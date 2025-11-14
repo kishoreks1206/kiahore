@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-Commerce Portal</title>
+
+<style>
+    /* Smooth scroll */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: Arial;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(to bottom right, #f0f4ff, #d9e6ff);
+    }
+
+    /* Navigation Bar */
+    nav {
+        background: linear-gradient(to right, #0066ff, #00ccff);
+        padding: 12px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        margin: 0;
+        padding: 0;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: yellow;
+        transform: scale(1.1);
+    }
+
+    /* Sections */
+    section {
+        padding: 40px;
+        margin: 25px auto;
+        width: 80%;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        animation: fadeIn 1s ease;
+    }
+
+    /* Fade in animation */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+        color: #003366;
+        text-shadow: 1px 1px 2px #ccc;
+    }
+
+    ul li {
+        font-size: 18px;
+        margin-bottom: 5px;
+    }
+
+    /* Inputs */
+    input, textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 8px 0;
+        border-radius: 8px;
+        border: 1px solid #aaa;
+        transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #0066ff;
+        box-shadow: 0 0 8px rgba(0,102,255,0.3);
+    }
+
+    /* Buttons */
+    button {
+        padding: 12px 22px;
+        background: linear-gradient(to right, #0066ff, #00ccff);
+        border: none;
+        cursor: pointer;
+        color: white;
+        font-weight: bold;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .container {
+        max-width: 700px;
+        margin: auto;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Navigation Menu -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#register">Register</a></li>
+    <li><a href="#login">Login</a></li>
+    <li><a href="#dashboard">Dashboard</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#contact">Contact Us</a></li>
+  </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="container">
+    <h2>🎉 Welcome to Our E-Commerce Portal</h2>
+    <p>Your one-stop shop for all amazing products!</p>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container">
+    <h2>🛒 Product Items</h2>
+    <ul>
+      <li>📱 Smartphone – $499</li>
+      <li>💻 Laptop – $899</li>
+      <li>🎧 Headphones – $59</li>
+      <li>📷 Camera – $299</li>
+    </ul>
+  </div>
+</section>
+
+<!-- REGISTRATION FORM -->
+<section id="register">
+  <div class="container">
+    <h2>📝 User Registration</h2>
+    <form id="registerForm">
+      <input type="text" id="regUser" placeholder="Enter Username">
+      <input type="email" id="regEmail" placeholder="Enter Email">
+      <input type="password" id="regPass" placeholder="Enter Password">
+      <input type="password" id="regCPass" placeholder="Confirm Password">
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</section>
+
+<!-- LOGIN FORM -->
+<section id="login">
+  <div class="container">
+    <h2>🔐 User Login</h2>
+    <form id="loginForm">
+      <input type="email" id="logEmail" placeholder="Enter Email">
+      <input type="password" id="logPass" placeholder="Enter Password">
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+  <div class="container">
+    <h2>📊 User Dashboard</h2>
+
+    <h3>📦 My Orders</h3>
+    <ul>
+      <li>Order #1 — Smartphone</li>
+      <li>Order #2 — Laptop</li>
+    </ul>
+
+    <h3>❤️ My Wishlist</h3>
+    <ul>
+      <li>Wireless Earbuds</li>
+      <li>Gaming Mouse</li>
+    </ul>
+
+    <h3>⭐ Comments & Reviews</h3>
+    <ul>
+      <li>“Great service!” – John</li>
+      <li>“Good quality!” – Anna</li>
+    </ul>
+
+    <h3>☎ Customer Care</h3>
+    <p>Email: support@ecommerce.com</p>
+    <p>Phone: +1 000 123 4567</p>
+
+    <h3>⚠ Report an Issue</h3>
+    <textarea placeholder="Describe the issue..."></textarea>
+    <button>Submit</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2>ℹ About Us</h2>
+    <p>We deliver top-quality products at the best prices. Your satisfaction is our priority.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2>📩 Contact Us</h2>
+    <p>Email: support@ecommerce.com</p>
+    <p>Phone: +1 000 123 4567</p>
+  </div>
+</section>
+
+<!-- JavaScript Form Validation -->
+<script>
+document.getElementById("registerForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let user = document.getElementById("regUser").value;
+  let email = document.getElementById("regEmail").value;
+  let pass = document.getElementById("regPass").value;
+  let cpass = document.getElementById("regCPass").value;
+
+  if(user === "") return alert("❗ Username required");
+  if(!email.includes("@")) return alert("❗ Invalid Email");
+  if(pass.length < 6) return alert("❗ Password must be at least 6 characters");
+  if(pass !== cpass) return alert("❗ Passwords do not match");
+
+  alert("✅ Registration Successful!");
+});
+
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let email = document.getElementById("logEmail").value;
+  let pass = document.getElementById("logPass").value;
+
+  if(!email.includes("@")) return alert("❗ Invalid Email");
+  if(pass === "") return alert("❗ Password required");
+
+  alert("✅ Login Successful!");
+});
+</script>
+
+</body>
+</html>
